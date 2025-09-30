@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🛒 Shopping Cart</h1>
+  <div class="cart">
+
+    <!-- Item 1 -->
+    <div class="cart-item">
+      <span class="item-name">T-Shirt</span>
+      <span class="item-price">$20</span>
+      <div class="quantity-controls">
+        <button class="minus-btn">-</button>
+        <span class="quantity">1</span>
+        <button class="plus-btn">+</button>
+      </div>
+      <button class="like-btn">❤️</button>
+      <button class="delete-btn">🗑</button>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="cart-item">
+      <span class="item-name">Jeans</span>
+      <span class="item-price">$40</span>
+      <div class="quantity-controls">
+        <button class="minus-btn">-</button>
+        <span class="quantity">2</span>
+        <button class="plus-btn">+</button>
+      </div>
+      <button class="like-btn">❤️</button>
+      <button class="delete-btn">🗑</button>
+    </div>
+
+    <!-- Item 3 -->
+    <div class="cart-item">
+      <span class="item-name">Shoes</span>
+      <span class="item-price">$60</span>
+      <div class="quantity-controls">
+        <button class="minus-btn">-</button>
+        <span class="quantity">1</span>
+        <button class="plus-btn">+</button>
+      </div>
+      <button class="like-btn">❤️</button>
+      <button class="delete-btn">🗑</button>
+    </div>
+
+  </div>
+
+  <!-- Total -->
+  <div class="total">
+    <h2>Total: <span id="total-price">$0</span></h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
